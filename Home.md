@@ -21,7 +21,7 @@ Having our Android code and the Gecko/GeckoView code in the same repository will
 
 ### What changes
 
-On March 18th, 2024, all commits in the Github repository [firefox-android](https://github.com/mozilla-mobile/firefox-android) are going to be migrated to [mozilla-central](https://hg.mozilla.org/mozilla-central). Contributing to Firefox for Android will be similar to Firefox Desktop: the same tools and the same process will be used. You can [get familiar with them starting today](https://firefox-source-docs.mozilla.org/contributing/contribution_quickref.html#firefox-contributors-quick-reference). We provided some additional details in the FAQ.
+On March 18th, 2024, all commits in the Github repository [firefox-android](https://github.com/mozilla-mobile/firefox-android) are going to be migrated to [mozilla-central](https://hg.mozilla.org/mozilla-central). Contributing to Firefox for Android will be similar to Firefox Desktop: the same tools and the same process will be used. You can [get familiar with them starting today](https://firefox-source-docs.mozilla.org/contributing/contribution_quickref.html#firefox-contributors-quick-reference). We provided some additional details in the [FAQ](https://github.com/mozilla-mobile/firefox-android/wiki/FAQ).
 
 As we prepare for this change, we want to thank you all for your help and support; your work has been critical to getting Fenix, Focus, and Android Components this far. We're grateful for your contributions, and believe these changes will make it easier to continue contributing to these projects. We will reach out individually on all open Pull Requests to discuss next steps, after the migration is done.
 
