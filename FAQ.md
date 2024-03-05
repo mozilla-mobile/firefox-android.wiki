@@ -20,13 +20,19 @@ No. Starting March 18th, 2024, contributions to Firefox for Android 126 and beyo
 
 ## Can I still fork a GitHub repository?
 
-Yes, you can fork [gecko-dev](https://github.com/mozilla/gecko-dev). It’s Mozilla’s official Git mirror of mozilla-central on [hg.mozilla.org](https://hg.mozilla.org/). It’s read-only so contributions will only be accepted through Phabricator.  \
-Note that this repository will move in the future as part of [the migration of Firefox Development from Mercurial to Git](https://groups.google.com/a/mozilla.org/g/firefox-dev/c/QnfydsDj48o/m/8WadV0_dBQAJ).
+Yes, you can fork [gecko-dev](https://github.com/mozilla/gecko-dev). It’s Mozilla’s official Git mirror of mozilla-central on [hg.mozilla.org](https://hg.mozilla.org/). It’s read-only so contributions will only be accepted through Phabricator. 
+Note that this repository will be deprecated in the future as part of [the migration of Firefox Development from Mercurial to Git](https://groups.google.com/a/mozilla.org/g/firefox-dev/c/QnfydsDj48o/m/8WadV0_dBQAJ).
 
 
 ## Will currently open Pull Requests be ported to Phabricator?
 
-We will assist in converting still open Pull Requests to Phabricator.
+After the migration is done, here are the steps to follow to convert a Github Pull Requests to Phabricator revision:
+1. `cd mozilla-unified`  # Go to the directory of your local clone. 
+1. `curl -L https://github.com/mozilla-mobile/firefox-android/pull/$PULL_REQUEST_NUMBER.patch > your.patch  # Replace $PULL_REQUEST_NUMBER`
+1. Depending on whether you use Mercurial or Git: 
+    1. `hg import –prefix mobile/android < your.patch`
+    1. `git am --directory=mobile/android your.patch`
+1. `moz-phab submit` 
 
 
 ## Will I still be able to build Fenix without compiling Gecko on my machine? 
