@@ -1,3 +1,5 @@
+# Upcoming migration to Mozilla Central
+
 📢 Hi everyone,
 
 Today, we are announcing the next step of our monorepo migration. On March 18th, the Fenix, Focus and Android Components projects will move into the [mozilla-central](https://hg.mozilla.org/mozilla-central) repository. This will make it easier and faster to build, test and release our Android apps. Firefox for Android 126 will be the first version hosted in the same repository as [GeckoView](https://mozilla.github.io/geckoview/). Firefox for Android 124 and 125 will continue to be updated and shipped from [GitHub](https://github.com/mozilla-mobile/firefox-android) as before.
