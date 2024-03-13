@@ -30,7 +30,7 @@ After the migration is done, here are the steps to follow to convert a Github Pu
 1. `cd mozilla-unified`  # Go to the directory of your local clone. 
 1. `curl -L https://github.com/mozilla-mobile/firefox-android/pull/$PULL_REQUEST_NUMBER.patch > your.patch  # Replace $PULL_REQUEST_NUMBER`
 1. Depending on whether you use Mercurial or Git: 
-    1. `hg import –prefix mobile/android < your.patch`
+    1. `hg import --prefix mobile/android your.patch`
     1. `git am --directory=mobile/android your.patch`
 1. `moz-phab submit` 
 
